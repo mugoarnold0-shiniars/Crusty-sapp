@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toll-Free Services Directory</title>
+
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #e8f4f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #00796b; /* Dark Teal */
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 20px auto;
+            overflow: hidden;
+            padding-bottom: 50px; /* Space for the fixed footer */
+        }
+
+        .service-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .service-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #00bcd4; /* Light Blue/Cyan Accent */
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #00796b;
+            margin-top: 0;
+            border-bottom: 2px solid #b2dfdb;
+            padding-bottom: 8px;
+        }
+
+        .service-card .number {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #e91e63; /* Pink for attention */
+            margin: 10px 0;
+            display: block;
+        }
+
+        .service-card p {
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📞 National Toll-Free Services Directory 📞</h1>
+    <p>Your access to essential, free-of-charge support and information.</p>
+</header>
+
+<div class="container">
+
+    <h2>Emergency and Essential Helplines (Dial 24/7)</h2>
+
+    <div class="service-list">
+
+        <div class="service-card">
+            <h3>Emergency Services (Police/Ambulance)</h3>
+            <span class="number">991</span>
+            <p>Use for immediate threats to life or property. Check local jurisdiction for non-emergency numbers.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Mental Health Crisis Line</h3>
+            <span class="number">1-800-123-HELP</span>
+            <p>Confidential support for individuals experiencing mental health crises or emotional distress.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Child Protection Hotline</h3>
+            <span class="number">254-75-9819560-KIDS</span>
+            <p>Report suspected child abuse or neglect. Available to everyone.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Disaster Relief & Information</h3>
+            <span class="number">254-75-9819560-RESCUE</span>
+            <p>Information on immediate disaster response, shelters, and aid distribution.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Consumer Protection</h3>
+            <span class="number">254-75-9819560-FRAUD</span>
+            <p>Report fraud, scams, and get advice on consumer rights and complaints.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Poison Control Center</h3>
+            <span class="number">254-75-9819560-TOXIC</span>
+            <p>Immediate guidance in case of poisoning or chemical exposure.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Disclaimer: Numbers provided are illustrative examples. Always verify the correct toll-free numbers for your specific region or country.</p>
+</footer>
+
+</body>
+</html>
